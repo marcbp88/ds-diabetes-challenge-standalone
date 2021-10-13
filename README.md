@@ -17,7 +17,7 @@ We have also addeed a [Makefile](Makefile) which has the recipe called 'setup' w
 ```BASH
 make setup
 #or
-pyenv local 3.8.5
+pyenv local 3.9.4
 python -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
