@@ -15,7 +15,7 @@ The added [requirements file](requirements.txt) contains all libraries and depen
 
 ### **`macOS`** type the following commands : 
 
-We have also added a [Makefile](Makefile) which has the recipe called 'setup' which will run all the commands for setting up the environment.
+- We have also added a [Makefile](Makefile) which has the recipe called 'setup' which will run all the commands for setting up the environment.
 Feel free to check and use if you are tired of copy pasting so many commands.
 
      ```BASH
