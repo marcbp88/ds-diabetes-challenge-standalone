@@ -5,21 +5,6 @@ After we learned some interesting algorithms to solve classification problems, i
 The first notebook will introduce the concept of **pipelines**. Sklearn provides us is with a module that makes the usage of pipelines fun and easy. 
 
 
-
-## Environment
-
-Use the requirements file in this repo to create a new virtual environment for this task.
-
-
-```BASH
-make setup
-#or
-pyenv local 3.11.3
-python -m venv .venv
-source .venv/bin/activate
-pip install --upgrade pip
-pip install -r requirements.txt
-```
 ## Set up your Environment
 
 Please make sure you have forked the repo and set up a new virtual environment. For this purpose you can use the following commands:
@@ -30,7 +15,9 @@ The added [requirements file](requirements.txt) contains all libraries and depen
 
 ### **`macOS`** type the following commands : 
 
-We have also added a [Makefile](Makefile) which has the recipe called 'setup' which will run all the commands for setting up the environment. Feel free to check and use if you are tired of copy pasting so many commands.
+We have also added a [Makefile](Makefile) which has the recipe called 'setup' which will run all the commands for setting up the environment.
+Feel free to check and use if you are tired of copy pasting so many commands.
+
      ```BASH
     make setup
     ```
@@ -38,6 +25,7 @@ We have also added a [Makefile](Makefile) which has the recipe called 'setup' wh
     ```BASH
     source .venv/bin/activate
     ```
+Or ....
 - Install the virtual environment and the required packages by following commands:
 
     ```BASH
@@ -47,6 +35,7 @@ We have also added a [Makefile](Makefile) which has the recipe called 'setup' wh
     pip install --upgrade pip
     pip install -r requirements.txt
     ```
+    
 ### **`WindowsOS`** type the following commands :
 
 - Install the virtual environment and the required packages by following commands.
@@ -61,7 +50,7 @@ We have also added a [Makefile](Makefile) which has the recipe called 'setup' wh
     pip install -r requirements.txt
     ```
 
-    For `Git-Bash` CLI :
+    For `Git-bash` CLI :
     ```
     pyenv local 3.11.3
     python -m venv .venv
