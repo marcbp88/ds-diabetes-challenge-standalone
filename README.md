@@ -5,19 +5,63 @@ After we learned some interesting algorithms to solve classification problems, i
 The first notebook will introduce the concept of **pipelines**. Sklearn provides us is with a module that makes the usage of pipelines fun and easy. 
 
 
+## Set up your Environment
 
-## Environment
+Please make sure you have forked the repo and set up a new virtual environment. For this purpose you can use the following commands:
 
-Use the requirements file in this repo to create a new virtual environment for this task.
+The added [requirements file](requirements.txt) contains all libraries and dependencies we need to execute the Predictive Regression notebooks.
 
-We have also added a [Makefile](Makefile) which has the recipe called 'setup' which will run all the commands for setting up the environment. Feel free to check and use if you are tired of copy pasting so many commands.
+*Note: If there are errors during environment setup, try removing the versions from the failing packages in the requirements file. M1 shizzle.*
 
-```BASH
-make setup
-#or
-pyenv local 3.11.3
-python -m venv .venv
-source .venv/bin/activate
-pip install --upgrade pip
-pip install -r requirements.txt
-```
+### **`macOS`** type the following commands : 
+
+- We have also added a [Makefile](Makefile) which has the recipe called 'setup' which will run all the commands for setting up the environment.
+Feel free to check and use if you are tired of copy pasting so many commands.
+
+     ```BASH
+    make setup
+    ```
+    After that active your environment by following commands:
+    ```BASH
+    source .venv/bin/activate
+    ```
+Or ....
+- Install the virtual environment and the required packages by following commands:
+
+    ```BASH
+    pyenv local 3.11.3
+    python -m venv .venv
+    source .venv/bin/activate
+    pip install --upgrade pip
+    pip install -r requirements.txt
+    ```
+    
+### **`WindowsOS`** type the following commands :
+
+- Install the virtual environment and the required packages by following commands.
+
+   For `PowerShell` CLI :
+
+    ```PowerShell
+    pyenv local 3.11.3
+    python -m venv .venv
+    .venv\Scripts\Activate.ps1
+    pip install --upgrade pip
+    pip install -r requirements.txt
+    ```
+
+    For `Git-bash` CLI :
+    ```
+    pyenv local 3.11.3
+    python -m venv .venv
+    source .venv/Scripts/activate
+    pip install --upgrade pip
+    pip install -r requirements.txt
+    ```
+
+    **`Note:`**
+    If you encounter an error when trying to run `pip install --upgrade pip`, try using the following command:
+    ```Bash
+    python.exe -m pip install --upgrade pip
+    ```
+  
