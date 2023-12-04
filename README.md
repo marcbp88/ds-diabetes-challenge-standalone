@@ -9,7 +9,7 @@ The first notebook will introduce the concept of **pipelines**. Sklearn provides
 
 Please make sure you have forked the repo and set up a new virtual environment. For this purpose you can use the following commands:
 
-The added [requirements file](requirements.txt) contains all libraries and dependencies we need to execute the Predictive Regression notebooks.
+The added [requirements file](requirements.txt) contains all libraries and dependencies we need to execute the Diabetes Challenge notebooks.
 
 *Note: If there are errors during environment setup, try removing the versions from the failing packages in the requirements file. M1 shizzle.*
 
