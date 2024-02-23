@@ -16,9 +16,7 @@ rm -f "$PYTHON_FILE"
 find . -type f -name '*.ipynb' -print0 |
     while IFS= read -r -d '' file; do
         # Extract import statements from Jupyter notebooks
-        # nbgrep "(from\s+\w+\s+import\s+(\*|\w+)(\s+as\s+\w+)?|(import\s+(\*|\w+)(\s+as\s+\w+)?(,\s*(\w+|\*))*)+)\s*(#.*)?$" "$file" | grep -v 'nbgrep:' | awk -F ':' '{sub(/^[^:]*:[^:]*:line [0-9]+:/, " ", $0)}1' 
-        cat "$file" | jq -r '.cells[] | select(.cell_type == "code") | .source[] | select(test("^import"))' | awk -F ':' '{sub(/^[^:]*:[^:]*:line [0-9]+:/, " ", $0)}1'
-        # cat EDA-and-modeling.ipynb | jq -r '.cells[] | select(.cell_type == "code") | .source[] | select(test("^import"))'
+        nbgrep "(from\s+\w+\s+import\s+(\*|\w+)(\s+as\s+\w+)?|(import\s+(\*|\w+)(\s+as\s+\w+)?(,\s*(\w+|\*))*)+)\s*(#.*)?$" "$file" | grep -v 'nbgrep:' | awk -F ':' '{sub(/^[^:]*:[^:]*:line [0-9]+:/, " ", $0)}1' 
     done | sort -u > "$PYTHON_FILE"
 echo "All extract import statements from Jupyter notebooks ....."
 cat  "$PYTHON_FILE"
