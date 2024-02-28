@@ -1,3 +1,4 @@
+[![Shipping files](https://github.com/neuefische/ds-diabetes-challenge/actions/workflows/workflow-02.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/neuefische/ds-diabetes-challenge/actions/workflows/workflow-02.yml)
 # Diabetes Challenge
 
 After we learned some interesting algorithms to solve classification problems, it's time to implement them on new data and to compare their performance. You can find the challenge for today in the second notebook [Diabetes Challenge](2_Diabetes_Challenge.ipynb). If you need more information about the data set, you can have a look at the [Paper](Paper_on_Diabetes_Mellitus_Data_Set.pdf) included in this repo.
